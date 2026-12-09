@@ -225,6 +225,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        <meta name="google-adsense-account" content="ca-pub-8547281058968485" />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8547281058968485"
+          crossOrigin="anonymous"
+        />
       </head>
       <body>
         <SmoothScrollProvider>{children}</SmoothScrollProvider>
