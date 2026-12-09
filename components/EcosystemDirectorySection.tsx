@@ -39,7 +39,7 @@ export const ECOSYSTEM_APPS: EcosystemApp[] = [
     description: 'On-device camera pose coaching, 12-hour AM/PM routine alarms, Health Connect sync, local RAG voice companion, and hardware Keystore encryption.',
     icon: Sparkles,
     badge: 'Flagship Health',
-    status: 'Google Play Beta Track',
+    status: 'Live on Google Play',
     packageId: 'com.amit.thrivefold',
     playUrl: 'https://play.google.com/store/apps/details?id=com.amit.thrivefold',
     betaUrl: 'https://play.google.com/apps/testing/com.amit.thrivefold',
