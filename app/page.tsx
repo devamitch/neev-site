@@ -9,7 +9,6 @@ import { FaqSection } from '@/components/FaqSection'
 import { EcosystemDirectorySection } from '@/components/EcosystemDirectorySection'
 import { BetaSignupSection } from '@/components/BetaSignupSection'
 import { SiteFooter } from '@/components/SiteFooter'
-import { AdSenseSlot } from '@/components/AdSenseSlot'
 
 export const metadata: Metadata = {
   alternates: { canonical: siteConfig.url },
@@ -41,8 +40,6 @@ export default function Page() {
 
           {/* Beta Waitlist Registration */}
           <BetaSignupSection />
-
-          <AdSenseSlot slot="footer" className="mx-auto max-w-6xl px-6 py-4" />
         </div>
       </main>
       <SiteFooter />

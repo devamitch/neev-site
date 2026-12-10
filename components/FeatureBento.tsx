@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { Calendar, Shield, MapPin, Heart, BookOpen, Layers, Check } from 'lucide-react'
+import { AdSenseSlot } from '@/components/AdSenseSlot'
 
 export function FeatureBento() {
   const cards = [
@@ -130,6 +131,7 @@ export function FeatureBento() {
             </div>
           )
         })}
+        <AdSenseSlot slot="home" variant="card" />
       </div>
     </section>
   )
