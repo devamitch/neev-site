@@ -9,6 +9,7 @@ import { FaqSection } from '@/components/FaqSection'
 import { EcosystemDirectorySection } from '@/components/EcosystemDirectorySection'
 import { BetaSignupSection } from '@/components/BetaSignupSection'
 import { SiteFooter } from '@/components/SiteFooter'
+import { AdSenseSlot } from '@/components/AdSenseSlot'
 
 export const metadata: Metadata = {
   alternates: { canonical: siteConfig.url },
@@ -32,6 +33,10 @@ export default function Page() {
           {/* 3D Spatial Radar & Offline Tile Maps */}
           <SpatialRadarShowcase />
 
+          <div className="mx-auto max-w-6xl px-6 my-6">
+            <AdSenseSlot slot="systemDesign" variant="wide" />
+          </div>
+
           {/* Comprehensive FAQ Section */}
           <FaqSection />
 
@@ -40,6 +45,10 @@ export default function Page() {
 
           {/* Beta Waitlist Registration */}
           <BetaSignupSection />
+
+          <div className="mx-auto max-w-6xl px-6 my-6">
+            <AdSenseSlot slot="feed" variant="wide" />
+          </div>
         </div>
       </main>
       <SiteFooter />
